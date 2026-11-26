@@ -1,12 +1,13 @@
-
-| **Title** | The King's Speech |
-|---|---|
-| **Year** | 2010 |
-| **Genre** | Film (Historical Drama) |
-| **Director** | Tom Hooper |
-| **Music** | Symphony No. 7 in A major, Op. 92, II. Allegretto |
-| **Composer** | Ludwig van Beethoven (1770–1827) |
-| **Disability** | Stuttering |
+---
+title: "The King's Speech"
+year: 2010
+genre: Film
+director: Tom Hooper
+music: "Symphony No. 7 in A major, Op. 92, II. Allegretto"
+composer: "Ludwig van Beethoven (1770–1827)"
+disability: Stuttering
+icd: "6A01.1"
+---
 
 # 킹스 스피치
 
