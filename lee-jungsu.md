@@ -23,7 +23,9 @@ This scene recalls our class discussion of listening. While hearing the melody l
 
 선율을 듣는 것만으로도 곡을 따라갈 수 있지만, 수업에서 배운 ‘청취’의 관점에서 보면 진태가 연주로 자신을 어떻게 표현하고 한가율이 그 표현에 어떻게 응답하는지까지 귀 기울이게 된다. 장애를 정체성의 일부로 보는 갈랜드-톰슨의 관점에서 이 장면은 진태가 자기 방식으로 타인과 관계를 맺는 모습을 보여 준다. 다만 관객이 진태의 뛰어난 재능을 본 뒤에야 그를 인정하게 된다면, 영화는 수업에서 비판적으로 살펴본 ‘극복 서사’를 되풀이할 수 있다. 내게 이 장면에서 가장 인상 깊었던 순간은 한가율이 진태의 연주를 동료 연주자의 표현으로 듣고, 자신의 연주로 응답하는 순간이다.
 
-<img src="./lee-jungsu.png" alt="Blue light on the left and orange light on the right overlap above piano keys." style="width:50%;" />
+<img src="./lee-jungsu.png" alt="피아노 건반 위로 왼쪽의 푸른빛과 오른쪽의 주황빛이 겹친다." style="width:50%;" />
 
 
-<img src="./lee-jungsu.png" alt="피아노 건반 위로 왼쪽의 푸른빛과 오른쪽의 주황빛이 겹친다" width="800" height="1000" /
+
+
+
