@@ -18,6 +18,8 @@ The song’s lively, repetitive beat gives Driss’s dancing a steady pulse and 
 
 This connects to the concepts of normality and normativity discussed in class: treating nondisabled bodies and behavior as “normal,” and expecting everyone to conform to that standard. If dancing in the same way were the measure of participation, Philippe’s enjoyment could be overlooked. Recognizing his different way of engaging challenges that expectation. In this scene, music does not remove disability; instead, it changes the way we view people with disabilities and what we recognize as participation.
 
+Of Arthur Frank’s three illness narrative types—restitution, chaos, and quest—I read Philippe’s story in this birthday party scene as closest to a quest narrative, in which meaning is sought within a life changed by illness or disability. The scene does not center on a cure or a return to his former physical condition, as a restitution narrative might. Instead, Philippe’s smile as he watches Driss dance suggests that pleasure and connection remain possible while he lives with tetraplegia. The lively, repetitive beat of “Boogie Wonderland” links Driss’s movements with Philippe’s response, helping the scene present this shared enjoyment as meaningful participation. This reading applies to this particular moment, rather than classifying Philippe’s entire life or suggesting that disability must lead to personal growth.
+
 Watch [Driss dance to “Boogie Wonderland” at Philippe’s birthday party](https://www.youtube.com/watch?v=yxefieJKFPw).
 
 For a related discussion, see [Hayoung Kwon’s entry on *The King’s Speech*](./kwon-hayoung.md), which examines how music changes the audience’s perception of a voice affected by stuttering. While *The King’s Speech* emphasizes the dignity of a public speech, *The Intouchables* highlights equal participation in shared enjoyment.
@@ -31,6 +33,8 @@ For a related discussion, see [Hayoung Kwon’s entry on *The King’s Speech*](
 곡의 경쾌하고 반복적인 박자는 드리스의 춤에 일정한 맥박을 부여하며 함께 즐기는 분위기를 만든다. 드리스의 춤을 보며 미소 짓는 필리프의 표정은 주변 사람들의 움직임과 나란히 놓이면서, 그가 다른 방식으로 이 순간에 참여하고 있음을 보여준다. 나는 음악과 춤, 필리프의 반응이 어우러지는 모습을 통해 그를 단순한 연민의 대상보다 파티의 즐거움을 함께 나누는 사람으로 바라보게 되었다. 필리프의 입장에서 상상해 보면, 이 순간은 장애만으로 자신을 규정하는 시선에서 벗어나 다른 사람들과 어울리는 기회처럼 다가왔다.
 
 이는 수업에서 다룬 정상성과 규범성 논의와 연결된다. 비장애인의 신체와 행동을 ‘정상’으로 간주하는 것과, 모두에게 그 기준에 맞추도록 요구하는 것은 이 장면을 해석할 때 돌아볼 지점이다. 같은 방식으로 춤추는 것만을 참여의 기준으로 삼으면 필리프의 즐거움을 놓칠 수 있다. 그가 다른 방식으로 함께하고 있음을 인정하는 것은 이러한 기대에 의문을 제기한다. 이 장면에서 음악은 장애를 없애기보다 장애가 있는 사람을 바라보는 시선과 우리가 참여로 인정하는 방식에 변화를 준다.
+
+아서 프랭크의 질환서사 세 유형인 복원·혼돈·탐구 가운데, 나는 이 생일 파티 장면에 나타난 필리프의 이야기를 질병이나 장애로 달라진 삶 속에서 의미를 찾는 탐구 서사에 가깝게 읽는다. 이 장면은 복원 서사에서 기대할 법한 치료나 이전의 신체 상태로 돌아가는 일을 중심에 두지 않는다. 드리스의 춤을 보며 미소 짓는 필리프의 모습은 사지마비가 있는 삶에서도 즐거움과 타인과의 연결이 가능함을 보여준다고 생각한다. 「Boogie Wonderland」의 경쾌하고 반복적인 박자는 드리스의 움직임과 필리프의 반응을 연결하며, 함께 나누는 즐거움이 의미 있는 참여로 드러나도록 돕는다. 다만 이는 이 특정한 순간에 대한 해석이며, 필리프의 삶 전체를 하나의 유형으로 분류하거나 장애가 반드시 개인의 성장으로 이어져야 한다는 뜻은 아니다.
 
 [필리프의 생일 파티에서 드리스가 「Boogie Wonderland」에 맞춰 춤추는 장면](https://www.youtube.com/watch?v=yxefieJKFPw)을 감상할 수 있다.
 
