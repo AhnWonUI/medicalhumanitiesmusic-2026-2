@@ -17,7 +17,7 @@ The lyrics of “Both Sides Now,” which examine clouds, love, and life from th
 
 This piece can be read alongside [another film about Deafness, *Sound of Metal*](./choi-seeun.md).
 
-Here is a video of Emilia Jones performing “Both Sides Now”.
+Here is a video of Emilia Jones performing ["Both sides now"](https://youtu.be/QUAg5sJEDww?si=QV5ygQ8c0U3hEPhR)
 
 <img src="./im-shihwn.png" alt="A performer uses sign language, facial expressions, and movement to convey music while Deaf audience members watch and feel vibrations through the floor and seats. Glowing waves symbolize experiencing music through sight and touch." style="width:25%;" />
 
