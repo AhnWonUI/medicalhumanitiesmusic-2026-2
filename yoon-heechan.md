@@ -1,0 +1,19 @@
+---
+Title: CODA
+Year: 2021
+Genre: Film
+Music: Both Sides, Now
+Composer: Joni Mitchell (1943-)
+Disease: Deafness
+ICD: AB52
+---
+
+# CODA
+
+In *CODA* (2021), directed by Sian Heder, Ruby Rossi is the only hearing member of a Deaf family, often interpreting for her relatives while pursuing her musical ambitions. During a school concert, the film cuts the sound as it shifts to her family's perspective, challenging the assumption that music must be experienced through hearing. At her Berklee College of Music audition, Ruby sings Joni Mitchell's ["Both Sides, Now"](https://www.youtube.com/watch?v=S3jN92J7fbg) and signs the lyrics for her family. The song's changing perspectives reflect Ruby's position between Deaf and hearing worlds, while her signing demonstrates how music can also be communicated visually. This challenges audism, the belief that hearing or behaving like a hearing person is superior. However, the family's understanding of the lyrics still depends on Ruby's interpretation. Providing sign-language interpretation, captions, and visual information at musical performances could reduce this dependence and make accessibility a shared responsibility rather than an individual's burden. A similar tension between individual adaptation and accessible environments appears in [an analysis of *Extraordinary Attorney Woo*](./you-minseo.md).
+
+# 코다
+
+시아 헤더 감독의 《코다》(2021)는 농인 가족의 유일한 청인인 루비가 가족의 통역을 맡는 일과 음악을 향한 꿈 사이에서 갈등하는 이야기다. 학교 합창 공연 장면에서 영화는 가족의 시점으로 전환하며 소리를 지워, 음악을 반드시 청각으로만 경험해야 한다는 통념에 의문을 제기한다. 이후 버클리 음대 오디션에서 루비는 조니 미첼의 [「Both Sides, Now」](https://www.youtube.com/watch?v=S3jN92J7fbg)를 부르며 가족을 위해 노랫말을 미국 수어로 전달한다. 서로 다른 관점에서 삶을 바라보는 노래의 주제는 농인과 청인의 세계를 오가는 루비의 상황과 맞닿아 있으며, 수어를 활용한 장면은 음악이 시각적 언어로도 전달될 수 있음을 보여 준다. 이는 청각이나 청인처럼 행동하는 능력을 우월한 기준으로 여기는 '청능주의(audism)'에 의문을 제기한다. 그러나 가족이 노랫말을 이해하기 위해 여전히 루비의 통역에 의존한다는 점은 공연 접근성의 책임에 대해 생각하게 한다. 공연장에서 수어 통역과 자막, 시각적 안내를 제공한다면 농인 관객은 가족 개인의 도움에만 의존하지 않고 음악을 접할 수 있을 것이다. 이처럼 접근성을 개인의 배려가 아닌 사회적 차원에서 보장해야 한다는 문제의식은 [《이상한 변호사 우영우》 분석](./you-minseo.md)과도 연결된다.
+
+<img src="./yoon-heechan.png" alt="무대 위에서 노래하며 손짓하는 여성과 이를 지켜보는 세 명의 관객 주변으로 빛나는 음표와 파동이 퍼져 있다." width="320" />
