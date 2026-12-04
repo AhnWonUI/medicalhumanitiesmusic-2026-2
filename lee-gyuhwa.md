@@ -14,6 +14,8 @@ In *Marathon* (2005), directed by Jeong Yoon-cheol, Chowon, a twenty-years-old m
 
 This scene also recalls [*Keys to the Heart* (2018)](./lee-jungsu.md), another film about autism and the piano.
 
+Chowon plays Chopin's Waltz in D-flat major, Op. 64 No. 1 (see [a performance by Seong-Jin Cho](https://www.youtube.com/watch?v=zW-3B9N7g1g)).
+
 <img src="./lee-gyuhwa.png" alt="A child with ear defenders playing the piano in a room decorated with marathon medals and running memorabilia" style="width:25%;" />
 
 Chowon's illness narrative in Marathon does not stay within a single type but moves from restitution through chaos toward quest. While his mother Kyeong-sook sets a sub-three-hour marathon as her goal to make him run like everyone else, the story takes the form of restitution, but when the coach Jeong-wook tells her not to confuse a child's love with obsession, her plan collapses and the narrative tilts toward chaos. The scene in which Chowon sits at the piano and plays Chopin's Waltz in D-flat major, Op. 64 No. 1 is the ground for reading this shift toward quest. In this scene music becomes a channel through which Chowon expresses, in regular rhythm, what he cannot say in words, and it shows him as the subject of his own story in a way that differs from the restitution standards of record and speed. Music is thus not a backdrop but the device that turns the direction of the narrative from chaos toward quest.
@@ -26,8 +28,6 @@ Chowon's illness narrative in Marathon does not stay within a single type but mo
 
 자폐 스펙트럼과 피아노를 다룬 영화 [『그것만이 내 세상』(2018)](./lee-jungsu.md)과 함께 읽으면 좋다.
 
-
-Chowon plays Chopin's Waltz in D-flat major, Op. 64 No. 1 (see [a performance by Seong-Jin Cho](https://www.youtube.com/watch?v=zW-3B9N7g1g)).
 
 초원은 쇼팽의 「왈츠 Op. 64 No. 1(강아지 왈츠)」을 연주한다([조성진의 연주](https://www.youtube.com/watch?v=zW-3B9N7g1g) 참고).
 
