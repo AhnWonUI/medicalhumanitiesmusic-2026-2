@@ -23,6 +23,7 @@ CODA has a structure opposite to that of this work. Whereas the protagonist in S
 
 Sound of Metal centers largely on an exploratory narrative. In the film, the protagonist confronts a reality different from his expectations. After the surgery, the sounds he hears through the microphone are quite disorienting because they differ from ordinary sound, yet his expression while listening to the chanson conveys a sense of accepting the reality given to him. Thus, one can imagine the protagonist going forward by accepting the changes that have occurred to him and adapting to them. The chanson is portrayed as music that shows the protagonist must face reality and move forward with his life.
 Marguerite Monno, René Rouzaud [ Cet Anneau D'or ],(https://www.youtube.com/watch?v=Q7wa5O1m4qI&t=143s)
+
 <img Style="width:75%;" alt="여자가 부르는 노래가 마이크로 인해 변형되어 들려 좌절하는 남자 " src="haeyong-jen.png" />
 
 # 해용-전.md
