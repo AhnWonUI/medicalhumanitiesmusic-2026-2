@@ -21,7 +21,7 @@ The protagonist, a drummer in a metal band, suddenly experiences sudden hearing 
 
 CODA has a structure opposite to that of this work. Whereas the protagonist in Sound of Metal is deaf, in CODA the characters around the protagonist are deaf, and the protagonist instead comes to understand them and persuades them of her dream in a way they can accept. By pushing back against audism in this way, its conclusion differs somewhat from that of Sound of Metal.
 
-Sound of Metal centers largely on an exploratory narrative. In the film, the protagonist confronts a reality different from his expectations. After the surgery, the sounds he hears through the microphone are quite disorienting because they differ from ordinary sound, yet his expression while listening to the chanson conveys a sense of accepting the reality given to him. Thus, one can imagine the protagonist going forward by accepting the changes that have occurred to him and adapting to them.
+Sound of Metal centers largely on an exploratory narrative. In the film, the protagonist confronts a reality different from his expectations. After the surgery, the sounds he hears through the microphone are quite disorienting because they differ from ordinary sound, yet his expression while listening to the chanson conveys a sense of accepting the reality given to him. Thus, one can imagine the protagonist going forward by accepting the changes that have occurred to him and adapting to them. The chanson is portrayed as music that shows the protagonist must face reality and move forward with his life.
 Marguerite Monno, René Rouzaud [ Cet Anneau D'or ],(https://www.youtube.com/watch?v=Q7wa5O1m4qI&t=143s)
 <img Style="width:75%;" alt="여자가 부르는 노래가 마이크로 인해 변형되어 들려 좌절하는 남자 " src="haeyong-jen.png" />
 
@@ -39,5 +39,5 @@ Marguerite Monno, René Rouzaud [ Cet Anneau D'or ],(https://www.youtube.com/wat
 
 코다는 해당 작품과는 상반된 구조를 가졌다. 사운드 오브 메탈에서는 주인공이 청각장애인 반면, 코다에서는 주인공을 제외한 그 주변 인물들이 청각장애를 가지고 주인공이 오히려 청각장애인들을 이해하고, 그들이 납득할 수 있는 방법으로 자신의 꿈을 설득해나간다. 이를 통해 청능주의를 반박하므로, 사운드 오브 메탈과는 약간 결론이 달라지게 된다. 
 
-사운드 오브 메탈은 탐구 서사가 주를 이룬다. 해당 영화에서 주인공은 자신의 기대와 다른 현실을 마주하게 된다. 수술 후 마이크를 통해 들리는 소리는 일반적인 소리와 달라 상당히 혼란스러워하지만, 샹송을 듣는 그의 표정에는 주어진 현실을 받아들이겠다는 생각이 느껴진다. 그래서 앞으로는 자신에게 나타난 변화를 받아들이고 이에 적응해 나가는 주인공의 모습이 상상된다.
+사운드 오브 메탈은 탐구 서사가 주를 이룬다. 해당 영화에서 주인공은 자신의 기대와 다른 현실을 마주하게 된다. 수술 후 마이크를 통해 들리는 소리는 일반적인 소리와 달라 상당히 혼란스러워하지만, 샹송을 듣는 그의 표정에는 주어진 현실을 받아들이겠다는 생각이 느껴진다. 그래서 앞으로는 자신에게 나타난 변화를 받아들이고 이에 적응해 나가는 주인공의 모습이 상상된다. 샹송은 주인공이 현실을 직시하고 살아가야 함을 보여주는 음악으로 묘사된다.
 Marguerite Monno, René Rouzaud [ Cet Anneau D'or ],(https://www.youtube.com/watch?v=Q7wa5O1m4qI&t=143s)
