@@ -16,7 +16,7 @@ Metallica's [*One*](https://youtu.be/WM8bTdBs-cw) (1988), composed by James Hetf
 
 ## My Funeral Music
 
-At my funeral, I want Jungwoo's [*From Me To You*](https://youtu.be/YSm8nVlGp5Y) to be played. Jungwoo wrote this song around the time of her graduation, wishing happiness for the friends who had shared all her joys and struggles. The melody is bright and upbeat, yet when you reflect on the lyrics, you can feel a bittersweet loneliness of farewell that the cheerful tune alone cannot erase. I hope there will be no gloom or sorrow at my funeral. I chose this song hoping its bright melody would lift away the sadness, while its lyrics—like "Please send your unspoken words adrift on the sunlight"—would encourage people to remember me and silently speak to me in their hearts even after I am gone.
+At my funeral, I want Jungwoo's [*From Me To You*](https://youtu.be/YSm8nVlGp5Y) to be played. Jungwoo wrote this song around the time of her graduation, wishing happiness for the friends who had shared all her joys and struggles. The melody is bright and upbeat, yet when you reflect on the lyrics, you can feel a bittersweet loneliness of farewell that the cheerful tune alone cannot erase. I hope there will be no gloom or sorrow at my funeral. I chose this song hoping its bright melody would ease people's sadness, while its lyrics—like "Please send your unspoken words adrift on the sunlight"—would encourage them to remember me and silently speak to me in their hearts even after I am gone.
 
 # One
 
